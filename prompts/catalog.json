@@ -1,0 +1,52 @@
+{
+  "prompts": {
+    "plain-english": {
+      "file": "plain-english.txt",
+      "description": "Explain a topic in everyday language, with a concrete example.",
+      "checks": [
+        {
+          "input": "In plain English, what is an API? Give one everyday example.",
+          "must_include": ["example"],
+          "max_words": 130
+        },
+        {
+          "input": "Explain what a password manager does in two or three sentences.",
+          "must_include": ["password"],
+          "max_words": 90
+        }
+      ]
+    },
+    "step-by-step": {
+      "file": "step-by-step.txt",
+      "description": "Break a non-specialist task into short, ordered actions.",
+      "checks": [
+        {
+          "input": "Give me three steps to organize files in a downloads folder.",
+          "must_include": ["1", "2", "3"],
+          "max_words": 110
+        },
+        {
+          "input": "Show two steps for checking whether a link looks suspicious.",
+          "must_include": ["1", "2"],
+          "max_words": 90
+        }
+      ]
+    },
+    "short-summary": {
+      "file": "short-summary.txt",
+      "description": "Summarize only the text provided, without adding outside facts.",
+      "checks": [
+        {
+          "input": "Summarize this in one sentence: The library will close at 5 p.m. on Friday for staff training. Regular Saturday hours are unchanged.",
+          "must_include": ["5 p.m.", "Saturday"],
+          "max_words": 55
+        },
+        {
+          "input": "Summarize this briefly: Mira sent the draft on Tuesday. Lee will review it by Thursday. The team will decide on Friday.",
+          "must_include": ["Tuesday", "Thursday", "Friday"],
+          "max_words": 50
+        }
+      ]
+    }
+  }
+}
